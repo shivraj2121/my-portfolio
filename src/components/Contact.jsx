@@ -10,7 +10,7 @@ function Contact() {
           a project idea, or just want to say hi — my inbox is always open!
         </p>
         <div className="contact-links">
-          <a href="https://mail.google.com/mail/?view=cm&to=shivrajhkadam2121@gmail.com" target="_blank" className="btn-primary">✉️ Email Me</a>
+          <a href="https://mail.google.com/mail/?view=cm&to=shivrajhkadam2121@gmail.com" target="_blank" className="btn-primary">✉️ Email</a>
           <a href="https://www.linkedin.com/in/shivraj-kadam-33141b314" target="_blank" className="btn-secondary">
             <FaLinkedin size={20} /> LinkedIn
           </a>
